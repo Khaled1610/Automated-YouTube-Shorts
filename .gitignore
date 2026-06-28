@@ -1,0 +1,6 @@
+client_secret.json
+token.pickle
+*.mp4
+*.wav
+seen_videos.json
+__pycache__/
